@@ -98,7 +98,15 @@
                 <label class="form-label">Teléfono de contacto</label>
                 <input type="tel" class="form-control" name="TelMovil" pattern="\d{10}" title="Debe contener exactamente 10 dígitos numéricos" maxlength="10" oninput="this.value = this.value.replace(/[^0-9]/g, '')" required>
             </div>
-            
+            <div class="col-md-12">
+                <label class="form-label">Correo electrónico del Centro de Trabajo</label>
+                <input type="email" class="form-control" name="CorreoCT" required>
+            </div>
+            <div class="col-md-12">
+                <label class="form-label">Clave de Elector (Rep)</label>
+                <input type="text" class="form-control" name="ClaveElector" minlength="18" maxlength="18" style="text-transform: uppercase;" required>
+                <small class="text-muted">18 caracteres alfanuméricos de la credencial INE.</small>
+            </div>
             <div class="col-md-12 mt-3">
                 <label class="form-label fw-bold">Fotografía del solicitante</label>
                 <input class="form-control" type="file" id="foto-solic" name="Foto_Solicitante_Representante" accept="image/*" required>
@@ -118,6 +126,12 @@
             </div>
             <div class="col-md-12">
                 <small class="text-muted">(Credencial para votar, pasaporte o cédula profesional)</small>
+            </div>
+            <div class="col-md-12 mt-3">
+                <label class="form-label fw-bold">Fotografía del Exterior del CT</label>
+                <input class="form-control" type="file" id="foto-exterior" name="Foto_Exterior_CT" accept="image/*" required>
+                <div id="badge-foto-exterior"></div>
+                <small class="text-muted">Fotografía clara de la fachada del Centro de Trabajo.</small>
             </div>
         </div>
 
@@ -160,7 +174,7 @@
         
         <div class="mt-4 text-center text-muted" style="font-size: 0.75rem;">
             <p>"Este formato no garantiza ni formaliza su participación en el Programa Jóvenes Construyendo el Futuro, en virtud de que se verificará previamente que cumple con los requisitos establecidos en las Reglas de Operación del Programa vigentes."</p>
-            <p class="fw-bold">Versión 1.23</p>
+            <p class="fw-bold">Versión 1.24</p>
         </div>
     </form>
 </div>
