@@ -1,4 +1,4 @@
-const CACHE_NAME = 'furt-ct-v1.23';
+const CACHE_NAME = 'furt-ct-v1.24';
 const urlsToCache = [
   './',
   './index.html',
